@@ -14,5 +14,5 @@
 
 ## Conception
 
-* [Maquettes / Mockups]
+* [Maquettes](Maquettes)
 * [Schéma de classes]
