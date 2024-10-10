@@ -1,6 +1,6 @@
-### Description du projet : **SimpleCook** – Livre de Recettes en Ligne
+### Description du projet : **CulinArc** – Livre de Recettes en Ligne
 
-**SimpleCook** est une plateforme web intuitive et accessible qui propose des recettes de cuisine simples organisées par catégories (entrées, plats, desserts, divers). L’objectif est de faciliter la recherche et le partage de recettes, tout en offrant une expérience utilisateur personnalisée.
+**CulinArc** est une plateforme web intuitive et accessible qui propose des recettes de cuisine simples organisées par catégories (entrées, plats, desserts, divers). L’objectif est de faciliter la recherche et le partage de recettes, tout en offrant une expérience utilisateur personnalisée.
 
 **Membres du groupe:**
 
@@ -11,7 +11,6 @@
 ## Analyse
 
 * [Cahier des charges](Cahier-des-charges)
-* [Spécifications détaillées](Spécifications-détaillées)
 
 ## Conception
 
