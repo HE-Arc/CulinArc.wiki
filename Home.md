@@ -7,3 +7,13 @@
 * Nicolas Magnin
 * Marilyn Teuscher
 * Bryan Dos Santos Ribeiro
+
+## Analyse
+
+* [Cahier des charges](Cahier-des-charges)
+* [Spécifications détaillées](Spécifications-détaillées)
+
+## Conception
+
+* [Maquettes / Mockups]
+* [Schéma de classes]
