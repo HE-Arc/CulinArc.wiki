@@ -15,4 +15,4 @@
 ## Conception
 
 * [Maquettes](Maquettes)
-* [Schéma de classes]
+* [Schéma de classes](Schéma-de-classes)
